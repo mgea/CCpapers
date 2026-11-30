@@ -17,15 +17,15 @@ Artículos:
     Enlace:   https://mgea.github.io/CCpapers/#/MetodologiaCrowdsourcing/
 
 -----
- 
- 
+
+
 * Gea, Miguel (2022) **Creación de narrativas digitales mediante Scrollytelling** [Versión Creative Commons CCBYSA](https://github.com/mgea/CCpapers/blob/main/Scrollytelling/README.md) (updated 15/08/2022)
 
     Enlace: https://mgea.github.io/CCpapers/#/Scrollytelling/
 
 
 ----
- 
+
 * Gea, Miguel (2022) **Aproximacíon al UX & Toolkits**, Artículo Creative Commons CCBYSA, online https://github.com/mgea/CCpapers/tree/main/UX (update 9/09/2022)
 
     Enlace: https://mgea.github.io/CCpapers/#/UX/
@@ -48,7 +48,9 @@ Artículos:
 
     Enlace:   https://mgea.github.io/CCpapers/#/bienvenidos_imagina/
 
+---
 
+* Gea, M. (2026). ***Procesos creativos en la era de la inteligencia artificial: el prompt como interfaz intermedial entre ficción y realidad*** [Repositorio de investigación]. GitHub. https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale
 
 <br>
 <br>
@@ -65,7 +67,6 @@ Dpt. Lenguajes y Sistemas Informático
 Universidad de Granada
 
 
- 
 
 
 
