@@ -38,19 +38,21 @@ Artículos:
 * Gea, Miguel (2023) **El Cómic digital expandido: técnicas de producción mediante crowdsourcing** [Repo Creative Commons CCBYSA](https://github.com/mgea/CCpapers/tree/main/e-comic) en El Cómic digital expandido: análisis y tendencias, en Gómez-Pérez, F.J. (ed.), El hipersector audiovisual-TIC. Una aproximación multidisciplinar. Salamanca: Comunicación Social Ediciones y Publicaciones. 2025 ISBN: 978-84-17600-88-4 D.O.I.:https://doi.org/10.52495/c9.emcs.43.c49 
 
     Enlace: https://mgea.github.io/CCpapers/#/e-comic/
+    
+    
 
 
 ----
 
-
-
 * Gea, Miguel (2024) **Bienvenidos al Mundo Imaginado**, en [Agora UOC](https://mgeam.folio.uoc.edu/2024/10/07/bienvenidos-al-mundo-imaginado/) 
 
     Enlace:   https://mgea.github.io/CCpapers/#/bienvenidos_imagina/
+    
+    
 
 ---
 
-* Gea, M. (2026). ***Procesos creativos en la era de la inteligencia artificial: el prompt como interfaz intermedial entre ficción y realidad*** [Repositorio de investigación]. GitHub. https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale
+* Gea, M. (2026). ***Procesos creativos en la era de la inteligencia artificial: el prompt como interfaz intermedial entre ficción y realidad*** [Repositorio de investigación]. GitHub. https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/
 
 <br>
 <br>
