@@ -56,5 +56,5 @@ Si utilizas la metodología, las matrices de evaluación o los materiales de est
 
 ## Licencia y aviso sobre propiedad intelectual
 
-* La metodología, textos académicos y matrices de evaluación se distribuyen bajo licencia Creative Commons CCBYSA
+* La metodología, textos académicos y matrices de evaluación se distribuyen bajo licencia Creative Commons CCBYNCSA
 * *Undertale*, *Papyrus* y *Sans* son propiedad intelectual de **Toby Fox** (2015). Los materiales derivados alojados en este repositorio tienen fines exclusivamente académicos, experimentales y de investigación sin ánimo de lucro.
