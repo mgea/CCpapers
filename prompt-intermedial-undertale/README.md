@@ -22,7 +22,7 @@ La investigación analiza el *prompt* en lenguaje natural como una **interfaz in
 
 El archivo experimental sigue la clasificación metodológica descrita en el **Apartado 4.6** del artículo, diferenciando tres tipos de materiales para garantizar la trazabilidad entre intervención humana y generación algorítmica:
 
-* [**`/docs`**](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/): Versión *preprint* del artículo, esquemas conceptuales (interfaz por capas: expresiva, estructurada y adaptativa) y referencias bibliográficas
+* [**`/docs`**](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/readme.md): Versión *preprint* del artículo, esquemas conceptuales (interfaz por capas: expresiva, estructurada y adaptativa) y referencias bibliográficas
 
   * [Versión larga (12.0)](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/articulo-12.0.md) 
   * [Versión resumida (12.1)](](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/articulo-12.1.md) )
