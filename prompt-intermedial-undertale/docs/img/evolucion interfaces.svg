@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Fondo blanco editorial -->
+  <rect width="1200" height="460" fill="#ffffff" />
+  
+  <!-- Título principal -->
+  <text x="600" y="42" font-size="22" font-weight="700" fill="#1a202c" text-anchor="middle" letter-spacing="0.5">
+    EVOLUCIÓN DE LAS INTERFACES PARA PROCESOS CREATIVOS
+  </text>
+  <line x1="270" y1="54" x2="930" y2="54" stroke="#cbd5e0" stroke-width="1.5" />
+
+  <!-- ==================== ETAPA 1 ==================== -->
+  <g id="etapa-1">
+    <!-- Cabecera Etapa 1 -->
+    <rect x="40" y="75" width="350" height="54" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" />
+    <text x="215" y="98" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">1. MANIPULACIÓN DIRECTA &amp; GUI</text>
+    <text x="215" y="117" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Años 1980s – 1990s</text>
+
+    <!-- Línea conectora de pasos -->
+    <line x1="95" y1="185" x2="335" y2="185" stroke="#94a3b8" stroke-width="2.5" />
+
+    <!-- Paso 1.1: Control directo -->
+    <circle cx="95" cy="185" r="34" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+    <polygon points="88,172 88,198 95,192 100,202 104,200 99,190 107,190" fill="#334155" />
+    <text x="95" y="238" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">Control directo</text>
+    <text x="95" y="253" font-size="10" fill="#475569" text-anchor="middle">Ratón y cursor</text>
+    <text x="95" y="266" font-size="10" fill="#475569" text-anchor="middle">en pantalla</text>
+
+    <!-- Paso 1.2: Simulación analógica -->
+    <circle cx="215" cy="185" r="34" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+    <rect x="200" y="172" width="30" height="24" rx="2" fill="none" stroke="#334155" stroke-width="2" />
+    <line x1="205" y1="191" x2="225" y2="176" stroke="#334155" stroke-width="2.5" stroke-linecap="round" />
+    <text x="215" y="238" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">Edición visual</text>
+    <text x="215" y="253" font-size="10" fill="#475569" text-anchor="middle">Simulación de</text>
+    <text x="215" y="266" font-size="10" fill="#475569" text-anchor="middle">herramientas físicas</text>
+
+    <!-- Paso 1.3: WIMP y XR -->
+    <circle cx="335" cy="185" r="34" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+    <rect x="319" y="172" width="22" height="16" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.8" />
+    <rect x="328" y="180" width="22" height="16" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.8" />
+    <text x="335" y="238" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">Interfaz WIMP y XR</text>
+    <text x="335" y="253" font-size="10" fill="#475569" text-anchor="middle">Sistema de ventanas</text>
+    <text x="335" y="266" font-size="10" fill="#475569" text-anchor="middle">y extensión a RA/RV</text>
+
+    <!-- Caja inferior de conceptos Etapa 1 -->
+    <rect x="40" y="290" width="350" height="125" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+    <text x="55" y="314" font-size="11" font-weight="700" fill="#334155">CONCEPTOS Y TÉCNICAS CLAVE:</text>
+    <text x="55" y="335" font-size="11" fill="#475569">• Metamedio de simulación (Kay; Manovich)</text>
+    <text x="55" y="355" font-size="11" fill="#475569">• Ventanas, iconos, menús y puntero (WIMP)</text>
+    <text x="55" y="375" font-size="11" fill="#475569">• Software cerrado (Photoshop, CAD, Premiere)</text>
+    <text x="55" y="395" font-size="11" fill="#475569">• Salto espacial: interfaces inmersivas XR (RA/RV)</text>
+  </g>
+
+  <!-- Flecha transición 1 -> 2 -->
+  <g id="flecha-1-2">
+    <line x1="395" y1="102" x2="418" y2="102" stroke="#475569" stroke-width="2.5" />
+    <polygon points="416,96 425,102 416,108" fill="#475569" />
+  </g>
+
+  <!-- ==================== ETAPA 2 ==================== -->
+  <g id="etapa-2">
+    <!-- Cabecera Etapa 2 -->
+    <rect x="425" y="75" width="350" height="54" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5" />
+    <text x="600" y="98" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="middle">2. DISEÑO GENERATIVO &amp; CREATIVE CODING</text>
+    <text x="600" y="117" font-size="12" font-weight="600" fill="#1d4ed8" text-anchor="middle">Años 2000s – 2010s</text>
+
+    <!-- Línea conectora de pasos -->
+    <line x1="480" y1="185" x2="720" y2="185" stroke="#60a5fa" stroke-width="2.5" />
+
+    <!-- Paso 2.1: Código explícito -->
+    <circle cx="480" cy="185" r="34" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+    <text x="480" y="190" font-size="16" font-weight="700" fill="#1e40af" text-anchor="middle">&lt;/&gt;</text>
+    <text x="480" y="238" font-size="11" font-weight="700" fill="#1e3a8a" text-anchor="middle">Código explícito</text>
+    <text x="480" y="253" font-size="10" fill="#1e40af" text-anchor="middle">Sintaxis formal</text>
+    <text x="480" y="266" font-size="10" fill="#1e40af" text-anchor="middle">(Processing, p5.js)</text>
+
+    <!-- Paso 2.2: Reglas y algoritmos -->
+    <circle cx="600" cy="185" r="34" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+    <circle cx="590" cy="177" r="4" fill="#1e40af" />
+    <circle cx="610" cy="177" r="4" fill="#1e40af" />
+    <circle cx="600" cy="195" r="4" fill="#1e40af" />
+    <line x1="590" y1="177" x2="610" y2="177" stroke="#1e40af" stroke-width="1.8" />
+    <line x1="590" y1="177" x2="600" y2="195" stroke="#1e40af" stroke-width="1.8" />
+    <line x1="610" y1="177" x2="600" y2="195" stroke="#1e40af" stroke-width="1.8" />
+    <text x="600" y="238" font-size="11" font-weight="700" fill="#1e3a8a" text-anchor="middle">Reglas lógicas</text>
+    <text x="600" y="253" font-size="10" fill="#1e40af" text-anchor="middle">Sistemas dinámicos</text>
+    <text x="600" y="266" font-size="10" fill="#1e40af" text-anchor="middle">y parametrización</text>
+
+    <!-- Paso 2.3: Morfogénesis -->
+    <circle cx="720" cy="185" r="34" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+    <polygon points="720,169 734,185 720,201 706,185" fill="none" stroke="#1e40af" stroke-width="1.8" />
+    <circle cx="720" cy="185" r="7" fill="none" stroke="#1e40af" stroke-width="1.5" />
+    <text x="720" y="238" font-size="11" font-weight="700" fill="#1e3a8a" text-anchor="middle">Forma emergente</text>
+    <text x="720" y="253" font-size="10" fill="#1e40af" text-anchor="middle">Resultado trazable</text>
+    <text x="720" y="266" font-size="10" fill="#1e40af" text-anchor="middle">desde el algoritmo</text>
+
+    <!-- Caja inferior de conceptos Etapa 2 -->
+    <rect x="425" y="290" width="350" height="125" rx="8" fill="#f0f7ff" stroke="#93c5fd" stroke-width="1.2" />
+    <text x="440" y="314" font-size="11" font-weight="700" fill="#1e3a8a">CONCEPTOS Y TÉCNICAS CLAVE:</text>
+    <text x="440" y="335" font-size="11" fill="#1e40af">• Democratización del código (Reas &amp; Fry)</text>
+    <text x="440" y="355" font-size="11" fill="#1e40af">• Geometría computacional y diseño paramétrico</text>
+    <text x="440" y="375" font-size="11" fill="#1e40af">• Live coding visual y arte reactivo / interactivo</text>
+    <text x="440" y="395" font-size="11" fill="#1e40af">• Transparencia entre código fuente y obra</text>
+  </g>
+
+  <!-- Flecha transición 2 -> 3 -->
+  <g id="flecha-2-3">
+    <line x1="780" y1="102" x2="803" y2="102" stroke="#475569" stroke-width="2.5" />
+    <polygon points="801,96 810,102 801,108" fill="#475569" />
+  </g>
+
+  <!-- ==================== ETAPA 3 ==================== -->
+  <g id="etapa-3">
+    <!-- Cabecera Etapa 3 -->
+    <rect x="810" y="75" width="350" height="54" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="1.5" />
+    <text x="985" y="98" font-size="14" font-weight="700" fill="#7c2d12" text-anchor="middle">3. PROMPT ENGINEERING &amp; IA GENERATIVA</text>
+    <text x="985" y="117" font-size="12" font-weight="600" fill="#c2410c" text-anchor="middle">Años 2020s – Presente</text>
+
+    <!-- Línea conectora de pasos -->
+    <line x1="865" y1="185" x2="1105" y2="185" stroke="#fb923c" stroke-width="2.5" />
+
+    <!-- Paso 3.1: Lenguaje natural -->
+    <circle cx="865" cy="185" r="34" fill="#fff7ed" stroke="#ea580c" stroke-width="2" />
+    <rect x="849" y="173" width="32" height="20" rx="4" fill="none" stroke="#9a3412" stroke-width="1.8" />
+    <line x1="855" y1="180" x2="875" y2="180" stroke="#9a3412" stroke-width="1.8" />
+    <line x1="855" y1="186" x2="868" y2="186" stroke="#9a3412" stroke-width="1.8" />
+    <text x="865" y="238" font-size="11" font-weight="700" fill="#7c2d12" text-anchor="middle">Lenguaje natural</text>
+    <text x="865" y="253" font-size="10" fill="#9a3412" text-anchor="middle">Instrucción semántica</text>
+    <text x="865" y="266" font-size="10" fill="#9a3412" text-anchor="middle">y Vibe Coding</text>
+
+    <!-- Paso 3.2: Espacio latente -->
+    <circle cx="985" cy="185" r="34" fill="#fff7ed" stroke="#ea580c" stroke-width="2" />
+    <circle cx="985" cy="185" r="13" fill="none" stroke="#9a3412" stroke-width="1.8" stroke-dasharray="3,2" />
+    <circle cx="985" cy="185" r="4" fill="#9a3412" />
+    <text x="985" y="238" font-size="11" font-weight="700" fill="#7c2d12" text-anchor="middle">Espacio latente</text>
+    <text x="985" y="253" font-size="10" fill="#9a3412" text-anchor="middle">Síntesis probabilística</text>
+    <text x="985" y="266" font-size="10" fill="#9a3412" text-anchor="middle">multimodal</text>
+
+    <!-- Paso 3.3: Cocreación y curación -->
+    <circle cx="1105" cy="185" r="34" fill="#fff7ed" stroke="#ea580c" stroke-width="2" />
+    <circle cx="1099" cy="185" r="9" fill="none" stroke="#9a3412" stroke-width="1.8" />
+    <circle cx="1111" cy="185" r="9" fill="none" stroke="#ea580c" stroke-width="1.8" />
+    <text x="1105" y="238" font-size="11" font-weight="700" fill="#7c2d12" text-anchor="middle">Cocreación crítica</text>
+    <text x="1105" y="253" font-size="10" fill="#9a3412" text-anchor="middle">Curación semiótica y</text>
+    <text x="1105" y="266" font-size="10" fill="#9a3412" text-anchor="middle">alfabetización cíborg</text>
+
+    <!-- Caja inferior de conceptos Etapa 3 -->
+    <rect x="810" y="290" width="350" height="125" rx="8" fill="#fffaf5" stroke="#fdba74" stroke-width="1.2" />
+    <text x="825" y="314" font-size="11" font-weight="700" fill="#7c2d12">CONCEPTOS Y TÉCNICAS CLAVE:</text>
+    <text x="825" y="335" font-size="11" fill="#9a3412">• Vibe coding y programación conversacional</text>
+    <text x="825" y="355" font-size="11" fill="#9a3412">• Prompt templates y modificadores estilísticos</text>
+    <text x="825" y="375" font-size="11" fill="#9a3412">• Intermedialidad «como si» (Rajewsky)</text>
+    <text x="825" y="395" font-size="11" fill="#9a3412">• Diseño superficial vs. profundo (Chun; Marino)</text>
+  </g>
+
+  <!-- Pie de esquema -->
+  <text x="600" y="442" font-size="11" fill="#64748b" text-anchor="middle" font-style="italic">
+    Constante evolutiva: traducción de la intención creativa humana a una estructura computable por el metamedio (Turing; Kay).
+  </text>
+</svg>
