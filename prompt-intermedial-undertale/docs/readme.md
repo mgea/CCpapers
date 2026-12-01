@@ -12,10 +12,10 @@
 
 Índice
 
-* [Versión larga artículo (12.0 - 01/12/2026)](https://github.com/mgea/CCpapers/blob/main/prompt-intermedial-undertale/docs/articulo-12.0.md) 
+* [Versión larga artículo (12.0 - 01/12/2026)](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/articulo-12.0.md) 
 
-* [Versión corta artículo (12.1 - 01/12/2026)](https://github.com/mgea/CCpapers/blob/main/prompt-intermedial-undertale/docs/articulo-12.0.md) 
+* [Versión corta artículo (12.1 - 01/12/2026)](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/articulo-12.1.md) 
 
-* [Anexo: Metodologia](https://github.com/mgea/CCpapers/blob/main/prompt-intermedial-undertale/docs/anexo-metodologia.md) 
+* [Anexo: Metodologia](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/anexo-metodologia.md) 
 
   
