@@ -25,7 +25,7 @@ El archivo experimental sigue la clasificación metodológica descrita en el **A
 * [**`/docs`**](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/readme.md): Versión *preprint* del artículo, esquemas conceptuales (interfaz por capas: expresiva, estructurada y adaptativa) y referencias bibliográficas
 
   * [Versión larga (12.0)](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/articulo-12.0.md) 
-  * [Versión resumida (12.1)](](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/articulo-12.1.md) )
+  * [Versión resumida (12.1)](https://mgea.github.io/CCpapers/#/prompt-intermedial-undertale/docs/articulo-12.1.md) 
 
   
 * **`/prompts`**: Registro estructurado de instrucciones, incluyendo pruebas de *slash storytelling* (`Personaje / Lugar / Acción / Estilo / Anomalía`), *turnaround prompts* y variaciones de ambigüedad controlada.

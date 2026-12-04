@@ -38,7 +38,7 @@ Tras las primeras interfaces de línea de comandos, las décadas de 1980 y 1990 
 
 A comienzos del siglo XXI, el **código generativo y el *creative coding*** —impulsado por entornos como Processing (Reas & Fry, 2007) u openFrameworks— desplazó el foco desde la manipulación de objetos hacia el diseño de reglas y sistemas dinámicos. En *Process Compendium* (2004–2010), Casey Reas demuestra que las instrucciones escritas en lenguaje natural sobre relaciones geométricas constituyen el núcleo conceptual de la obra antes de su traducción a código (Reas, 2010).   
 
-<img src="./img/Compendium-process6.png" alt="Compendium-process6" style="zoom:50%;" />
+<img src="./img/Compendium-process6.png" alt="Compendium-process6" style="zoom:30%;" />
 
 **Figura 2.** *Process Compendium* (2004–2010), Casey Reas. Sistemas generativos basados en reglas de movimiento e interacción entre elementos geométricos. Secuencia de Process 6. Fuente: https://gray.reas.com/text
 
@@ -119,7 +119,7 @@ Para articular libertad expresiva y precisión técnica, este trabajo propone co
 2. **Interfaz estructurada:** Incorpora parámetros, referencias visuales, jerarquías y restricciones explícitas para gobernar la continuidad y el estilo.   
 3. **Interfaz adaptativa (horizonte de desarrollo):** Sistemas capaces de aprender las preferencias estéticas y patrones iterativos del creador para ajustar la mediación sin anular su autonomía.   
 
-<img src="./img/prompt-capas.jpeg" alt="prompt-capas" style="zoom:50%;" />
+<img src="./img/prompt-capas.jpeg" alt="prompt-capas" style="zoom:30%;" />
 
 **Figura 6.** *El prompt como interfaz generativa por capas.* Modelo de mediación iterativa entre la intención creativa, los niveles de abstracción de la interfaz (expresiva, estructurada y adaptativa), el sistema de inteligencia artificial y la evaluación humana que retroalimenta el proceso. Elaboración propia.
 
